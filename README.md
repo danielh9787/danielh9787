@@ -1,4 +1,4 @@
-## Hi there 👋
+## I am a Synthetic Biologist working on my coding skills for experiments, data analysis and statistics in the future 👋
 
 <!--
 **danielh9787/danielh9787** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
